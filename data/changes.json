@@ -1,4 +1,23 @@
 {
- "run_at": "2026-12-02T17:36:18+00:00",
- "changes": []
+ "run_at": "2026-12-03T19:41:45+00:00",
+ "changes": [
+  {
+   "board": "pico-audio-pack",
+   "vendor": "pimoroni",
+   "vendor_name": "Pimoroni",
+   "url": "https://shop.pimoroni.com/products/pico-audio-pack",
+   "variant_label": null,
+   "currency": "GBP",
+   "price_note": "ex VAT",
+   "used_market": false,
+   "checked_at": "2026-12-03T19:45:01+00:00",
+   "title": "Pico Audio Pack (Line-Out and Headphone Amp)",
+   "in_stock": true,
+   "price": 12.5,
+   "source": "shopify .js",
+   "status": "in_stock",
+   "ok": true,
+   "changed": "restock"
+  }
+ ]
 }
