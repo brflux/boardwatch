@@ -1,23 +1,4 @@
 {
- "run_at": "2026-12-26T14:59:06+00:00",
- "changes": [
-  {
-   "board": "bela-gem-multi",
-   "vendor": "thonk",
-   "vendor_name": "Thonk",
-   "url": "https://www.thonk.co.uk/shop/board-only-bela-gem-multi/",
-   "variant_label": "Board only",
-   "currency": "GBP",
-   "price_note": "as listed by store API (may exclude VAT)",
-   "used_market": false,
-   "checked_at": "2026-12-26T15:02:15+00:00",
-   "title": "Board only – Bela Gem Multi",
-   "in_stock": false,
-   "price": 118.0,
-   "source": "WooCommerce Store API",
-   "status": "out_of_stock",
-   "ok": true,
-   "changed": "sold_out"
-  }
- ]
+ "run_at": "2026-12-26T19:29:02+00:00",
+ "changes": []
 }
