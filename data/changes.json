@@ -1,4 +1,50 @@
 {
- "run_at": "2027-01-02T07:53:29+00:00",
- "changes": []
+ "run_at": "2027-01-02T15:30:55+00:00",
+ "changes": [
+  {
+   "board": "teensy-41",
+   "vendor": "reverb",
+   "vendor_name": "Reverb (used market)",
+   "url": "https://reverb.com/marketplace?query=teensy%204.1",
+   "variant_label": null,
+   "currency": "USD",
+   "price_note": null,
+   "used_market": true,
+   "checked_at": "2027-01-02T15:34:52+00:00",
+   "in_stock": true,
+   "price": 275.0,
+   "listing_count": 1,
+   "listings": [
+    {
+     "id": 103263838,
+     "title": "Deftaudio Teensy 1U- Teensy 4.1 8x14 1U MIDI and Audio interface",
+     "url": "https://reverb.com/item/103263838-deftaudio-teensy-1u-teensy-4-1-8x14-1u-midi-and-audio-interface",
+     "condition": "Excellent",
+     "price": 275.0,
+     "currency": "USD",
+     "shipping_us": 35.83,
+     "qty": 1,
+     "unit_price": 275.0,
+     "offers_enabled": true,
+     "shop_name": "atLfo ",
+     "photo": "https://rvb-img.reverb.com/i/s--RozK-Ccr--/quality=medium-low,height=400,width=400,fit=cover,gravity=bottom/4ba560da-5452-4ad9-8f91-c87250225bef.jpeg",
+     "published_at": "2026-11-14T22:52:16-06:00"
+    }
+   ],
+   "listing_ids": [
+    103263838
+   ],
+   "min_price": 275.0,
+   "min_unit_price": 275.0,
+   "status": "used_listings",
+   "source": "Reverb public API",
+   "buy_url": "https://reverb.com/item/103263838-deftaudio-teensy-1u-teensy-4-1-8x14-1u-midi-and-audio-interface",
+   "ok": true,
+   "changed": "new_used_listing",
+   "report_lines": [
+    "New on Reverb: Deftaudio Teensy 1U- Teensy 4.1 8x14 1U MIDI and Audio interface for $275.00"
+   ],
+   "report_line": "New on Reverb: Deftaudio Teensy 1U- Teensy 4.1 8x14 1U MIDI and Audio interface for $275.00"
+  }
+ ]
 }
